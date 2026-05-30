@@ -1,0 +1,51 @@
+{
+  "testFile": "D://Annotation - TestCases.xlsx",
+  "retryCount": 0,
+  "timeout": 60000,
+  "parallel": false,
+  "browser": "chromium",
+  "ci": false,
+  "suiteToRun": "",
+  "webhookUrl": "",
+  "dashboardUrl": "",
+  "maxWorkers": 1,
+  "isHeadless": false,
+  "requestResponseMinTime": 5000,
+  "waitForEmail": {
+    "timeoutSeconds": 60,
+    "intervalSeconds": 5
+  },
+  "defineConfigTiming": {
+    "timeout": 200000,
+    "actionTimeout": 15000,
+    "navigationTimeout": 120000,
+    "max": 10,
+    "threshold": 90000
+  },
+  "visualTesting": {
+    "baselineDir": "./visual-baseline",
+    "threshold": 0.1
+  },
+  "performance": {
+    "loadTimeThreshold": 35000,
+    "fcpThreshold": 2000
+  },
+  "isLoginRequired": false,
+  "reportTemplatePath": "",
+  "baseUrl": "https://example.com",
+  "screenshotOnFailure": true,
+  "traceOnFailure": true,
+  "output": {
+    "root": "output",
+    "playwrightReport": "output/playwright-report",
+    "results": "output/results",
+    "reports": "output/reports",
+    "visualBaseline": "output/visual-baseline",
+    "visualDiff": "output/visual-diff",
+    "downloads": "downloads",
+    "screenshots": "output/reports/screenshots"
+  },
+  "loginConfigPath": "./config/loginConfig.json",
+  "storageStatePath": "./playwright-auth/storageState.json",
+  "storageStateMaxAgeHours": 24
+}

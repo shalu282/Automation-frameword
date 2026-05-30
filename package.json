@@ -1,0 +1,25 @@
+{
+  "name": "d2b-excel-automation",
+  "version": "1.0.0",
+  "description": "Excel-driven Playwright automation framework with suites, test data, and output management",
+  "scripts": {
+    "test": "node scripts/run-with-email.js",
+    "test:no-email": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:parallel": "npx playwright test --workers=4",
+    "test:junit": "npx playwright test --reporter=junit,line",
+    "email:report": "node scripts/send-report-email.js",
+    "build": "npx tsc --noEmit",
+    "sample:excel": "node scripts/generate-sample-excel.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.17",
+    "nodemailer": "^8.0.8",
+    "xlsx": "^0.18.5"
+  }
+}
